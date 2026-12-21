@@ -7,4 +7,4 @@ Follow us on **YouTube, Instagram and Facebook, or visit us at Subhani Nagar.**
 
 
 
-in Brief:** 3dGameZone, Chilakaluripet: video game shop with gameplay videos and reels. Come and play!**
+in Brief:**3dGameZone**, **Chilakaluripet: video game shop with gameplay videos and reels**. _**Come and play**_!
